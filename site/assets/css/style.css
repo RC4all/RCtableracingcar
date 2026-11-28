@@ -223,10 +223,10 @@ mark{background:linear-gradient(transparent 58%,var(--race-glow) 58%);color:inhe
 .hero .eyebrow{color:var(--race-light)}
 .hero h1{color:#fff}
 .hero .lead{color:#b9bfc6}
-.hero-media{position:relative}
+.hero-media{position:relative;display:grid;gap:24px;min-width:0}
 .hero-media img,.hero-media svg{width:100%;border:1px solid var(--ink-3);background:var(--ink-2)}
 .hero-badge{
-  position:absolute;bottom:-16px;left:-16px;background:var(--race);color:#fff;
+  justify-self:end;background:var(--race);color:#fff;
   padding:12px 16px;font:700 13px/1 var(--font-mono);letter-spacing:.12em;
   box-shadow:var(--shadow-race);
 }
@@ -692,7 +692,7 @@ select.inp{appearance:none;background-image:linear-gradient(45deg,transparent 50
   .faq .faq-a{padding-right:0}
   .tool-head{padding:14px 18px}
   .tool-head h2,.tool-head h3{font-size:19px}
-  .hero-badge{left:auto;right:0;bottom:-12px;font-size:11px;padding:10px 13px}
+  .hero-badge{font-size:11px;padding:10px 13px}
   .callout,.tool-body,.radio-detail{padding:20px}
   .reco{padding:20px}
 }

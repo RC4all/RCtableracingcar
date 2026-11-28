@@ -190,6 +190,17 @@
   function initBudget() {
     var root = $('#budget-tool');
     if (!root) return;
+    // Les montants éditoriaux utilisent la même base que le calculateur.
+    var starter = CARS.c76.prix + MATS.xs.prix + OPTIONS.bordures.prix;
+    var group = CARS.c76.prix * 4 + MATS.l.prix + OPTIONS.bordures.prix;
+    var prices = {
+      starter: starter, group: group, perPilot: Math.round(group / 4),
+      car: CARS.c76.prix, mat: MATS.xs.prix, bordures: OPTIONS.bordures.prix
+    };
+    $$('[data-budget-price]').forEach(function (el) {
+      var key = el.getAttribute('data-budget-price');
+      el.textContent = (key === 'group' || key === 'perPilot' ? '≈ ' : '') + prices[key] + ' €';
+    });
     var out = $('[data-budget-out]', root);
     var s = { car: 'c76', mat: 'l', pilotes: 1, bordures: true, radio: false, rfid: false };
 

@@ -56,18 +56,15 @@ P["entretien"] = {
     Si ta voiture est neuve, ne roule pas à fond dès le début : roule 15 minutes à 20&nbsp;%. Cela permet
     d’apprendre en douceur, mais surtout de bien roder le moteur pour de meilleures performances par la suite.</p>
 
-    <p class="answer" style="margin-bottom:40px" data-reveal><strong>Une minute entre chaque batterie suffit.</strong>
-    Cheveux retirés à la pincette (30&nbsp;s), pneus essuyés au chiffon humide (15&nbsp;s), roues vérifiées
-    libres (10&nbsp;s), puis charge une fois la batterie refroidie. C’est le meilleur gain de vitesse
-    disponible, et il est gratuit.</p>
+    <p class="answer" style="margin-bottom:40px" data-reveal><strong>Si tu roules jusqu’à l’épuisement de la batterie,</strong> pense à la recharger 5 minutes avant de ranger. La batterie se coupe à 3&nbsp;Volts, ce qui est trop bas et risque de l’endommager à long terme. Il faut recharger juste 5 minutes, pas plus, pour qu’elle revienne vers 3,70 à 3,80&nbsp;V, une bonne tension de stockage.</p>
 
     <h2 class="h2" style="margin-bottom:26px" data-reveal>La routine, batterie par batterie</h2>
     <ol class="steps" data-stagger>
+      <li class="step"><span class="step-n" aria-hidden="true">30min</span><div><h3 class="h3">LA CHARGE</h3><p>Idéalement, charge avant d’aller rouler. Ça prend environ 30 minutes, voire 35. Si tu charges trop longtemps à l’avance, ça peut user prématurément la batterie.</p></div></li>
       <li class="step"><span class="step-n" aria-hidden="true">30s</span><div><h3 class="h3">Les axes de roues</h3><p>Cheveux et fibres retirés à la pincette autour des axes. C’est la première cause de perte de vitesse, loin devant toutes les autres.</p></div></li>
-      <li class="step"><span class="step-n" aria-hidden="true">15s</span><div><h3 class="h3">Les pneus</h3><p>Essuyés au chiffon légèrement humide, puis séchés. Aucun produit miracle ne fait mieux.</p></div></li>
       <li class="step"><span class="step-n" aria-hidden="true">10s</span><div><h3 class="h3">Les roues à la main</h3><p>Elles doivent tourner libres, sans point dur. Un point dur signale une fibre coincée ou un axe forcé.</p></div></li>
-      <li class="step"><span class="step-n" aria-hidden="true">5min</span><div><h3 class="h3">La charge</h3><p>Batterie refroidie, puis rechargée. Jamais de charge sur une LiPo chaude : c’est ce qui la tue en une saison.</p></div></li>
-      <li class="step"><span class="step-n" aria-hidden="true">Fin</span><div><h3 class="h3">Le rangement</h3><p>Tapis roulé sans plier les bordures, voitures rangées à plat.</p></div></li>
+      <li class="step"><span class="step-n" aria-hidden="true">5min</span><div><h3 class="h3">LA RECHARGE</h3><p>N’oublie pas de mettre l’interrupteur sur OFF, sinon ça ne chargera pas. Après la course, recharge juste 5 minutes pour ne pas stocker la batterie complètement vide. Et si tu veux recharger pour rouler, attends quelques minutes que la batterie refroidisse avant de brancher le chargeur.</p></div></li>
+      <li class="step"><span class="step-n" aria-hidden="true">Fin</span><div><h3 class="h3">Le rangement</h3><p>Tapis roulé ou plié en 4 dans un sac, système de comptage sans sa pochette, voitures rangées dans une petite boîte, et on fixe le prochain RDV avec les amis.</p></div></li>
     </ol>
   </div>
 </section>
@@ -414,7 +411,7 @@ P["budget"] = {
     "crumb": "Où acheter & budget",
     "title": "Budget RC 1/76 — combien coûte vraiment le RC racing sur table",
     "desc": "Calculateur de budget RC 1/76 : voiture, tapis, bordures, radio et comptage "
-            "de tours, pour un pilote ou pour un club. Budget de départ à partir d’environ 115 €, "
+            "de tours, pour un pilote ou pour un club. Budget personnalisé, "
             "prix constatés en 2026.",
     "image": "photos/tapis-turbo-racing-l.jpg",
     "image_alt": "Plan d’un tapis de course Turbo Racing pour le 1/76",
@@ -428,7 +425,7 @@ P["budget"] = {
         "@type": "FAQPage",
         "mainEntity": [
             {"@type": "Question", "name": "Combien coûte le RC table car racing pour débuter ?",
-             "acceptedAnswer": {"@type": "Answer", "text": "Comptez environ 115 € pour un budget de départ complet : une voiture Turbo Racing C76 à environ 85 €, un tapis Turbo Racing XS à environ 15 €, et des bordures en polyuréthane autour de 15 € les 5 mètres. La radio, la batterie et le chargeur sont fournis avec la voiture."}},
+             "acceptedAnswer": {"@type": "Answer", "text": "Le budget de départ comprend une voiture Turbo Racing C76, un tapis Turbo Racing XS et des bordures en polyuréthane. Le calculateur utilise les prix de référence du site pour estimer le total. La radio, la batterie et le chargeur sont fournis avec la voiture."}},
             {"@type": "Question", "name": "Que faut-il vérifier avant d’acheter une RC 1/76 ?",
              "acceptedAnswer": {"@type": "Answer", "text": "Que le kit soit complet — radiocommande, batterie, chargeur, deux carrosseries — et que le modèle annoncé soit bien celui de la photo. Prévoyez quatre piles AAA, qui ne sont jamais fournies."}},
             {"@type": "Question", "name": "Quel matériel peut attendre quand on débute en RC 1/76 ?",
@@ -442,16 +439,16 @@ P["budget"] = {
     <h1 class="h1" style="color:#fff">Où acheter &amp; combien ça coûte</h1>
     <p class="lead">Compose ta liste et vois le total. Les prix sont indicatifs, constatés en 2026 chez les
     revendeurs de modélisme et sur les grandes plateformes — ce site n’a aucun lien commercial avec les marques citées.</p>
-    <ul class="facts"><li>Entrée <b>≈ 115 €</b></li><li>4 pilotes <b>≈ 415 €</b></li><li>Soit <b>≈ 104 € / pilote</b></li><li>Prix <b>2026</b></li></ul>
+    <ul class="facts"><li>Entrée <b>≈ <span data-budget-price="starter">—</span></b></li><li>4 pilotes <b data-budget-price="group">—</b></li><li>Soit <b><span data-budget-price="perPilot">—</span> / pilote</b></li><li>Prix <b>2026</b></li></ul>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <p class="answer" style="margin-bottom:40px" data-reveal><strong>Le budget de départ est d’environ 115&nbsp;€ :</strong>
-    une Turbo Racing C76 (≈&nbsp;85&nbsp;€, radio et batterie incluses), un tapis XS (≈&nbsp;15&nbsp;€) et
-    des bordures PU (≈&nbsp;15&nbsp;€). Tu peux partager avec des amis le coût d’un tapis XL et garder un
-    budget serré pour débuter.</p>
+    <p class="answer" style="margin-bottom:40px" data-reveal><strong>Le budget de départ est d’environ <span data-budget-price="starter">—</span> :</strong>
+    une Turbo Racing C76 (≈&nbsp;<span data-budget-price="car">—</span>, radio et batterie incluses), un tapis XS (≈&nbsp;<span data-budget-price="mat">—</span>) et
+    des bordures PU (≈&nbsp;<span data-budget-price="bordures">—</span>). Tu peux partager avec des amis le coût d’un tapis XL et garder un
+    budget serré pour débuter. Les prix sont approximatifs, basés sur les sites chinois et taxes incluses.</p>
 
     <section id="budget-tool" class="tool" data-reveal>
       <div class="tool-head">
@@ -462,23 +459,23 @@ P["budget"] = {
         <div>
           <div class="field"><span class="tiny">La voiture</span>
             <div class="chips" role="group" aria-label="Choisir la voiture">
-              <button type="button" class="chip" data-b="car" data-v="mini" aria-pressed="false">Turbo Racing MINI · 50 €</button>
-              <button type="button" class="chip" data-b="car" data-v="c76" aria-pressed="true">Turbo Racing C76 · 85 €</button>
-              <button type="button" class="chip" data-b="car" data-v="c76le" aria-pressed="false">Turbo Racing C76LE · 95 €</button>
+              <button type="button" class="chip" data-b="car" data-v="mini" aria-pressed="false">Turbo Racing MINI</button>
+              <button type="button" class="chip" data-b="car" data-v="c76" aria-pressed="true">Turbo Racing C76</button>
+              <button type="button" class="chip" data-b="car" data-v="c78" aria-pressed="false">Turbo Racing C78</button>
             </div></div>
           <div class="field"><span class="tiny">Le tapis</span>
             <div class="chips" role="group" aria-label="Choisir le tapis">
-              <button type="button" class="chip" data-b="mat" data-v="xs" aria-pressed="false">XS 95 × 50 · 15 €</button>
-              <button type="button" class="chip" data-b="mat" data-v="m" aria-pressed="false">M 120 × 80 · 40 €</button>
-              <button type="button" class="chip" data-b="mat" data-v="l" aria-pressed="true">L 160 × 90 · 60 €</button>
-              <button type="button" class="chip" data-b="mat" data-v="xl" aria-pressed="false">XL 240 × 120 · 120 €</button>
-              <button type="button" class="chip" data-b="mat" data-v="none" aria-pressed="false">Circuit maison · 0 €</button>
+              <button type="button" class="chip" data-b="mat" data-v="xs" aria-pressed="false">XS 95 × 50</button>
+              <button type="button" class="chip" data-b="mat" data-v="m" aria-pressed="false">M 120 × 80</button>
+              <button type="button" class="chip" data-b="mat" data-v="l" aria-pressed="true">L 160 × 90</button>
+              <button type="button" class="chip" data-b="mat" data-v="xl" aria-pressed="false">XL 240 × 120</button>
+              <button type="button" class="chip" data-b="mat" data-v="none" aria-pressed="false">Circuit maison</button>
             </div></div>
           <div class="field"><span class="tiny">Les options</span>
             <div class="chips" role="group" aria-label="Options">
-              <button type="button" class="chip" data-b="opt" data-v="bordures" aria-pressed="true">Bordures PU 5 m · 15 €</button>
-              <button type="button" class="chip" data-b="opt" data-v="radio" aria-pressed="false">Radio P32S · 45 €</button>
-              <button type="button" class="chip" data-b="opt" data-v="rfid" aria-pressed="false">Comptage RFID · 179 €</button>
+              <button type="button" class="chip" data-b="opt" data-v="bordures" aria-pressed="true">Bordures PU 5 m</button>
+              <button type="button" class="chip" data-b="opt" data-v="radio" aria-pressed="false">Radio P32S</button>
+              <button type="button" class="chip" data-b="opt" data-v="rfid" aria-pressed="false">Comptage RFID</button>
             </div></div>
           <div class="field" style="margin-bottom:0"><span class="tiny">Combien de pilotes ?</span>
             <div class="chips" role="group" aria-label="Nombre de pilotes">
