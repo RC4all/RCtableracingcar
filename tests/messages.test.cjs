@@ -1,7 +1,8 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { createHandler, PREFIX } = require('../lib/messages.cjs');
+const { createHandler: createMessageHandler, PREFIX } = require('../lib/messages.cjs');
+const createHandler = (store, env) => createMessageHandler(store, env, async () => {});
 const env = { BLOB_READ_WRITE_TOKEN: 'test-secret-not-a-real-token' };
 function storage() {
   const files = new Map();
@@ -80,4 +81,44 @@ test('pagination : 30 messages par lot, aucun objet interne dans le mur', async 
   store.files.set('messages/rate/private.json','{}');const h=createHandler(store,env);
   const first=await call(h,request({method:'GET'}));assert.equal(first.data.messages.length,30);
   const second=await call(h,request({method:'GET',query:{cursor:first.data.cursor}}));assert.equal(second.data.messages.length,1);assert.equal(second.data.cursor,null);
+});
+
+test('e-mail facultatif conservé uniquement dans le stockage privé, jamais dans les réponses publiques', async () => {
+  const store = storage();
+  const handler = createHandler(store, env);
+  const req = request();
+  req.body.email = '  pilote@example.com  ';
+  const post = await call(handler, req);
+  assert.equal(post.code, 201);
+  const path = [...store.files.keys()].find(key => key.startsWith(PREFIX));
+  assert.equal(JSON.parse(store.files.get(path)).email, 'pilote@example.com');
+  assert.equal(Object.hasOwn(post.data.message, 'email'), false);
+  assert.ok(!JSON.stringify(post.data).includes('pilote@example.com'));
+  const get = await call(handler, request({ method: 'GET' }));
+  assert.equal(get.code, 200);
+  assert.equal(get.data.messages[0].id, post.data.message.id);
+  assert.equal(Object.hasOwn(get.data.messages[0], 'email'), false);
+  assert.ok(!JSON.stringify(get.data).includes('pilote@example.com'));
+});
+test('les messages sans e-mail restent acceptés', async () => {
+  for (const email of [undefined, '', '   ']) {
+    const store = storage();
+    const req = request();
+    if (email !== undefined) req.body.email = email;
+    assert.equal((await call(createHandler(store, env), req)).code, 201);
+    const path = [...store.files.keys()].find(key => key.startsWith(PREFIX));
+    assert.equal(Object.hasOwn(JSON.parse(store.files.get(path)), 'email'), false);
+  }
+});
+test('refuse les e-mails invalides avant toute écriture', async () => {
+  const store = storage();
+  const handler = createHandler(store, env);
+  for (const email of ['invalide', 'pilote@', 'pilote @example.com', 'pilote@example.com\r\nBcc: spam@example.com', 'a'.repeat(250) + '@ex.fr', 12, {}, null]) {
+    const req = request();
+    req.body.email = email;
+    const result = await call(handler, req);
+    assert.equal(result.code, 400);
+    assert.ok(!JSON.stringify(result.data).includes(String(email)));
+  }
+  assert.equal(store.files.size, 0);
 });

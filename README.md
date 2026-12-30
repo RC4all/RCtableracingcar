@@ -92,10 +92,15 @@ constatés en 2026.
 ## Messages des visiteurs
 
 `messages.html` est accessible depuis le menu Communauté. Les visiteurs publient
-un pseudo et un texte sans compte ni adresse e-mail. La publication est immédiate.
+un pseudo et un texte sans compte. Une adresse e-mail facultative permet de demander
+une réponse personnelle. La publication est immédiate.
 Les messages sont stockés en JSON dans **Vercel Blob privé** et restent disponibles
 après les redéploiements. `api/messages.js` est une fonction Vercel ; les autres
 pages restent statiques. Le navigateur n’a jamais accès au jeton du stockage.
+L’adresse e-mail facultative est enregistrée dans le Blob privé, mais exclue des
+réponses publiques GET et POST. La commande propriétaire `messages list` permet
+de la consulter pour répondre personnellement. Une alerte peut aussi être envoyée
+automatiquement à l’adresse de Contact une fois Resend configuré.
 
 ### Activation dans Vercel
 
@@ -131,3 +136,48 @@ La suppression ne nécessite pas d’interface d’administration publique. Apr�
 suppression, le cache de lecture peut prendre jusqu’à 15 secondes pour expirer.
 
 Tests : `pnpm test`. Ils simulent le stockage sans modifier le store de production.
+
+
+### Alertes e-mail des nouveaux messages
+
+L’alerte est envoyée à **c9149t0yz@relay.firefox.com**, comme la page Contact.
+Elle contient le pseudo, le texte, la date et l’adresse facultative du visiteur.
+Cette dernière est utilisée comme `Reply-To`, jamais comme expéditeur. Aucun
+accusé de réception automatique n’est envoyé au visiteur.
+
+L’envoi utilise l’API Resend, depuis la fonction serveur et sans nouveau SDK.
+Pour l’activer :
+
+1. Créer un compte Resend et vérifier un domaine d’envoi que tu possèdes, par
+   exemple `rctableracingcar.fr` ou un sous-domaine dédié. Ajouter chez le
+   gestionnaire DNS les enregistrements demandés par Resend et attendre Verified.
+   Cela ne nécessite pas de changer l’adresse de réception Firefox Relay.
+2. Créer une clé API Resend autorisée à envoyer depuis ce domaine.
+3. Ajouter dans les variables du projet Vercel :
+   - `RESEND_API_KEY` : la clé secrète Resend ;
+   - `MESSAGES_EMAIL_FROM` : par exemple
+     `RC Table Racing Car <notifications@rctableracingcar.fr>`, uniquement si ce
+     domaine a été vérifié dans Resend. Ne pas utiliser l’adresse Relay ou celle
+     du visiteur comme expéditeur.
+4. Activer ces variables pour Production (et Preview si les alertes y sont aussi
+   souhaitées), puis redéployer le nouveau code.
+5. Publier un message test et vérifier la réception de l’alerte. L’acceptation par
+   Resend ne garantit pas la livraison finale : ses journaux permettent de
+   vérifier l’envoi ou un éventuel rejet. Vérifier également les indésirables et
+   que le masque Firefox Relay autorise les transferts.
+
+La fonction attend la réponse de Resend (délai maximal 6 secondes) après avoir
+sauvegardé le message. Une panne e-mail ne fait pas échouer sa publication.
+Les échecs et configurations manquantes sont signalés dans les logs Vercel
+par `Messages notification failed`, sans contenu de message ni adresse privée.
+Il n’y a pas de file automatique de relance. Pour réessayer une alerte à partir
+d’un message déjà enregistré, charger les secrets dans l’environnement local :
+
+```sh
+node --env-file=.env.local scripts/moderate-messages.cjs notify UUID_DU_MESSAGE
+```
+
+Une clé d’idempotence par message évite les doublons lors des relances à
+l’identique pendant 24 heures ; passé ce délai, une relance peut envoyer un
+nouvel e-mail. La commande `notify` contacte réellement le service d’envoi.
+Les tests utilisent uniquement des simulations et n’expédient aucun e-mail.

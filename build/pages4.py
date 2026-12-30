@@ -585,7 +585,7 @@ P["mentions"] = {
       interactifs (comparateur, sélecteur, calculateur de budget) fonctionnent entièrement dans le navigateur :
       aucune information saisie n’est transmise. Le formulaire de contact ouvre votre logiciel de messagerie et
       ne transite par aucun serveur.</p>
-      <p class="prose" style="margin-top:12px">Sur la page Messages, le pseudo, le texte, le type et la date de publication sont enregistrés chez Vercel et affichés publiquement dès l’envoi. Aucune adresse e-mail n’est demandée. Pour limiter les envois répétés, une empreinte temporaire de l’adresse réseau est conservée séparément et supprimée automatiquement après au moins un jour. Pour demander le retrait d’un message, utilise la <a href="contact.html">page contact</a>.</p></div>
+      <p class="prose" style="margin-top:12px">Sur la page Messages, le pseudo, le texte, le type et la date de publication sont enregistrés chez Vercel et affichés publiquement dès l’envoi. Une adresse e-mail peut être fournie à titre facultatif pour recevoir une réponse personnelle. Elle est conservée dans le stockage privé avec le message, accessible uniquement au responsable du site, et n’est jamais renvoyée par l’API publique. Une notification contenant le message et l’adresse e-mail facultative peut être transmise au responsable du site par le service d’envoi Resend. Pour limiter les envois répétés, une empreinte temporaire de l’adresse réseau est conservée séparément et supprimée automatiquement après au moins un jour. Pour demander le retrait d’un message, utilise la <a href="contact.html">page contact</a>.</p></div>
     <div><h2 class="h3" style="margin-bottom:10px">Propriété intellectuelle</h2>
       <p class="prose">Les textes et illustrations de ce site sont la propriété de leur auteur. Toute
       reprise est bienvenue à condition de citer « RC Table Racing Car » et de renvoyer vers la page source.
@@ -699,20 +699,21 @@ P["messages"] = {
     "body": """
 <section class="page-head">
   <div class="wrap page-head-inner stack" style="--gap:20px">
-    <p class="eyebrow">Communauté · Le mur des visiteurs</p>
+    <p class="eyebrow">Communauté</p>
     <h1 class="h1" style="color:#fff">Messages</h1>
-    <p class="lead">Une question, un avis ou une expérience à partager ? Laisse un mot à la communauté du RC racing sur table.</p>
+    <p class="lead">Ce site est tenu par un pilote, pas par une marque. Écris-moi pour signaler un club,
+    proposer une photo de circuit, corriger une erreur technique ou organiser une rencontre.</p>
   </div>
 </section>
 <section class="section">
-  <div class="wrap grid g2" style="align-items:start">
+  <div class="wrap grid g-side" style="align-items:start">
     <div class="stack" style="--gap:20px">
-      <p class="eyebrow">À toi de jouer</p>
-      <h2 class="h2">Laisser un message</h2>
-      <p>Ton message est publié dès son envoi. Seuls ton pseudo, le type de contribution et ton message sont demandés ; aucune adresse e-mail n’est nécessaire.</p>
+      <h2 class="h2">Écrire un message</h2>
+      <p>Ton message est publié dès son envoi. Tu peux aussi laisser ton adresse e-mail si tu souhaites une réponse personnelle ; elle restera privée.</p>
       <form id="message-form" class="form-grid" action="/api/messages" method="post">
         <div hidden aria-hidden="true"><label for="message-website">Site web</label><input id="message-website" name="website" tabindex="-1" autocomplete="off"></div>
         <div><label class="lb" for="message-pseudo">Ton pseudo</label><input class="inp" id="message-pseudo" name="pseudo" required minlength="2" maxlength="40" autocomplete="nickname"></div>
+        <div><label class="lb" for="message-email">Ton adresse e-mail (facultatif)</label><input class="inp" type="email" id="message-email" name="email" maxlength="254" autocomplete="email" aria-describedby="message-email-help"><p class="tiny" id="message-email-help" style="margin-top:8px">Pour recevoir une réponse personnelle. Ton adresse sera accessible uniquement au responsable du site et ne sera pas affichée avec ton message.</p></div>
         <div><label class="lb" for="message-type">Tu souhaites partager…</label><select class="inp" id="message-type" name="type"><option>Un message</option><option>Une question</option><option>Un avis</option></select></div>
         <div><label class="lb" for="message-text">Ton message</label><textarea class="inp" id="message-text" name="message" required minlength="10" maxlength="1500" aria-describedby="message-help"></textarea><p class="tiny" id="message-help" style="margin-top:8px">De 10 à 1 500 caractères. Évite les coordonnées personnelles et les liens publicitaires.</p></div>
         <label style="display:flex;align-items:flex-start;gap:12px"><input type="checkbox" name="accord" required style="margin-top:6px;flex-shrink:0"><span>J’accepte la publication de mon pseudo et de mon message sur cette page.</span></label>
@@ -722,11 +723,18 @@ P["messages"] = {
       </form>
       <noscript><p>Active JavaScript pour publier un message. Pour nous contacter, écris à <a href="mailto:c9149t0yz@relay.firefox.com">c9149t0yz@relay.firefox.com</a>.</p></noscript>
     </div>
-    <aside class="callout">
-      <p class="eyebrow">L’esprit du paddock</p>
-      <h2 class="h3" style="margin:12px 0">Des échanges entre passionnés</h2>
-      <p>Débutants et pilotes expérimentés sont les bienvenus. Partage tes essais, pose ta question ou raconte ta dernière course, avec respect et bonne humeur.</p>
-      <p style="margin-top:16px">Pour une demande privée, une correction ou le retrait d’un message, passe par la <a href="contact.html">page contact</a>.</p>
+    <aside class="stack" style="--gap:20px">
+      <div class="callout callout--race"><span class="tiny">Le plus rapide</span>
+        <h2 class="h3" style="margin:6px 0 10px">Le groupe Facebook</h2>
+        <p class="prose">« Turbo Racing RC 1:76 France » — pour une réponse en quelques heures et l’avis de
+        plusieurs pilotes plutôt qu’un seul.</p></div>
+      <div class="callout"><span class="tiny">Ce site est indépendant</span>
+        <p class="prose" style="margin-top:8px">Aucun partenariat, aucune commission, aucun lien commercial avec
+        Turbo&nbsp;Racing, LDARC ou les revendeurs cités. Les prix sont des ordres de grandeur constatés,
+        pas des offres.</p></div>
+      <div class="callout"><span class="tiny">Une erreur technique ?</span>
+        <p class="prose" style="margin-top:8px">Signale-la précisément — page, phrase, et ce qui devrait être
+        écrit. Le but est que ce site devienne la référence du 1/76, et ça se construit à plusieurs.</p></div>
     </aside>
   </div>
 </section>

@@ -60,6 +60,7 @@
       var response = await fetch('/api/messages', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ pseudo: form.elements.pseudo.value.trim(), type: form.elements.type.value,
+          email: form.elements.email ? form.elements.email.value.trim() : '',
           message: form.elements.message.value.trim(), consent: form.elements.accord.checked, website: form.elements.website.value })
       });
       var data = await response.json();

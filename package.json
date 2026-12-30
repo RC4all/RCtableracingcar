@@ -2,7 +2,7 @@
   "name": "rc-table-racing-car",
   "private": true,
   "scripts": {
-    "test": "node --test tests/messages.test.cjs",
+    "test": "node --test tests/*.test.cjs",
     "messages": "node scripts/moderate-messages.cjs"
   },
   "dependencies": {
