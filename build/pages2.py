@@ -189,7 +189,7 @@ P["c76"] = {
     "url": "guide-turbo-racing-c76.html",
     "crumb": "Guide du C76",
     "title": "Turbo Racing C76 — guide complet du châssis TC-06 à l’échelle 1/76",
-    "desc": "Fiche de référence du Turbo Racing C76 : châssis TC-06, 5,8 cm, 20 à 30 minutes "
+    "desc": "Fiche de référence du Turbo Racing C76 : châssis TC-06, 6 cm, 20 à 30 minutes "
             "d’autonomie selon l’usage, ≈ 85 €. Routine de session, points de vigilance direction, "
             "transmission et pneus.",
     "image": "photos/c76-avant.jpg",
@@ -202,7 +202,7 @@ P["c76"] = {
         "@context": "https://schema.org",
         "@type": "Thing",
         "name": "Turbo Racing C76",
-        "description": "Voiture radiocommandée à l’échelle 1/76 sur châssis TC-06, longueur 5,8 cm, "
+        "description": "Voiture radiocommandée à l’échelle 1/76 sur châssis TC-06, longueur 6 cm, "
                        "autonomie de 20 à 30 minutes selon l’usage. Modèle de référence du RC table car racing.",
         "brand": {"@type": "Brand", "name": "Turbo Racing"},
         "category": "Voiture radiocommandée échelle 1/76",
@@ -210,7 +210,7 @@ P["c76"] = {
         "additionalProperty": [
             {"@type": "PropertyValue", "name": "Châssis", "value": "TC-06"},
             {"@type": "PropertyValue", "name": "Échelle", "value": "1/76"},
-            {"@type": "PropertyValue", "name": "Longueur", "value": "5,8 cm"},
+            {"@type": "PropertyValue", "name": "Longueur", "value": "6 cm"},
             {"@type": "PropertyValue", "name": "Empattement réglable", "value": "33,5 à 34,5 mm"},
             {"@type": "PropertyValue", "name": "Transmission", "value": "Propulsion (2 roues motrices)"},
             {"@type": "PropertyValue", "name": "Moteur", "value": "Coreless 1020, environ 42 000 tr/min"},
@@ -242,7 +242,7 @@ P["c76"] = {
 
 """ + statbar([
         ("Châssis", "TC-06", ""),
-        ("Longueur", "5,8 cm", ""),
+        ("Longueur", "6 cm", ""),
         ("Autonomie", "20-30 min", ""),
         ("Prix constaté", '≈&nbsp;<span data-count="85" data-suffix="&nbsp;€">85&nbsp;€</span>', ""),
     ]) + """
@@ -301,7 +301,7 @@ P["c76"] = {
       </div>
       <dl class="specs" data-reveal="right">
         <div><dt>Échelle</dt><dd>1/76</dd></div>
-        <div><dt>Longueur</dt><dd>5,8 cm</dd></div>
+        <div><dt>Longueur</dt><dd>6 cm</dd></div>
         <div><dt>Châssis</dt><dd>TC-06</dd></div>
         <div><dt>Empattement</dt><dd>33,5–34,5 mm</dd></div>
         <div><dt>Transmission</dt><dd>Propulsion</dd></div>
@@ -591,7 +591,7 @@ P["pilotage"] = {
 <section class="section">
   <div class="wrap">
     <p class="answer" style="margin-bottom:40px" data-reveal><strong>Le principe central :</strong> en 1/76,
-    une voiture de 5,8&nbsp;cm n’a aucune masse pour rattraper une glissade. Il faut donc <strong>séparer les
+    une voiture de 6&nbsp;cm n’a aucune masse pour rattraper une glissade. Il faut donc <strong>séparer les
     gestes</strong> — freiner en ligne droite, puis tourner — et corriger au bout des doigts plutôt qu’au
     grand mouvement. La régularité bat la vitesse brute à presque tous les coups.</p>
 

@@ -99,7 +99,7 @@ CE QUI A ÉTÉ FAIT POUR LE GEO (visibilité dans les réponses des IA)
   · Un bloc « réponse directe » (encadré orange) en haut de chaque page de
     fond : les IA citent les paragraphes qui répondent en une fois
   · Des chiffres précis, unités et dates plutôt que des formules vagues
-    — « 5,8 cm », « 95 × 50 cm », « ≈ 59 € », « 20 à 30 minutes », « 2026 »
+    — « 6 cm », « 95 × 50 cm », « ≈ 59 € », « 20 à 30 minutes », « 2026 »
   · Trois FAQPage balisées (radio, pilotage, budget) + la page FAQ complète
   · Trois HowTo balisés (débuter, entretien, organiser une course)
   · Des tableaux comparatifs : format que les modèles extraient très bien

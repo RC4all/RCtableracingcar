@@ -13,7 +13,7 @@ P["index"] = {
     "crumb": "Accueil",
     "title": "RC Table Racing Car — le guide du RC racing sur table à l’échelle 1/76",
     "og_title": "RC Table Racing Car · Small cars, big racing",
-    "desc": "Faire courir des voitures radiocommandées de 5,8 cm sur une table : matériel, "
+    "desc": "Faire courir des voitures radiocommandées de 6 cm sur une table : matériel, "
             "réglages, circuits, budget et règlement. Le guide francophone de l’échelle 1/76, "
             "avec comparateur Turbo Racing et calculateur de budget.",
     "image": "photos/grille-depart-tapis.jpg",
@@ -57,14 +57,14 @@ P["index"] = {
       </div>
     </div>
     <div class="hero-media" data-parallax="0.05">""" + HERO_SVG + """
-      <span class="hero-badge">1/76 · 5,8 CM</span>
+      <span class="hero-badge">1/76 · 6 CM</span>
     </div>
   </div>
 </section>
 
 """ + statbar([
         ("Échelle", "1/76", ""),
-        ("Taille", '<span data-count="5,8" data-suffix="&nbsp;cm">5,8&nbsp;cm</span>', ""),
+        ("Taille", '<span data-count="6" data-suffix="&nbsp;cm">6&nbsp;cm</span>', ""),
         ("Espace nécessaire", "95 × 50 cm", ""),
         ("Budget de départ", '≈&nbsp;<a href="choisir-son-modele.html#comparateur" title="Voir le comparateur des prix" style="color:#fff"><span data-count="85" data-suffix="&nbsp;€">85&nbsp;€</span></a>', ""),
     ]) + """
@@ -123,14 +123,14 @@ P["index"] = {
   <div class="grid g-side scale-band">
     <div class="wrap stack scale-band-txt">
       <p class="eyebrow">L’échelle, en vrai</p>
-      <h2 class="h2" style="color:#fff">5,8 cm.<br>Ça tient dans la main.</h2>
+      <h2 class="h2" style="color:#fff">6 cm.<br>Ça tient dans la main.</h2>
       <p class="lead">C’est toute la proposition : une voiture assez petite pour qu’une piste complète
       tienne sur une table, assez sérieuse pour que le pilotage compte. Direction et gaz proportionnels,
       pneus interchangeables, réglages fins — au format d’une boîte d’allumettes.</p>
     </div>
     <img class="scale-band-img" src="img/photos/echelle-dans-la-main.webp" width="900" height="384"
          loading="lazy" decoding="async"
-         alt="Voiture radiocommandée à l’échelle 1/76 posée dans le creux d’une main, qui montre ses 5,8 cm de long">
+         alt="Voiture radiocommandée à l’échelle 1/76 posée dans le creux d’une main, qui montre ses 6 cm de long">
   </div>
 </section>
 
@@ -359,7 +359,7 @@ P["pourquoi"] = {
   <div class="wrap page-head-inner stack" style="--gap:20px">
     <p class="eyebrow">RC table car racing · 1/76</p>
     <h1 class="h1" style="color:#fff">Pourquoi en acheter une&nbsp;?</h1>
-    <p class="lead">Parce qu’une voiture de 5,8&nbsp;cm peut transformer une table en circuit, et une soirée ordinaire en vrai moment de partage.</p>
+    <p class="lead">Parce qu’une voiture de 6&nbsp;cm peut transformer une table en circuit, et une soirée ordinaire en vrai moment de partage.</p>
     <ul class="facts"><li>Entre amis <b>Fous rires</b></li><li>En famille <b>À partager</b></li><li>Au bureau <b>Challenge</b></li><li>Au volant <b>Précision</b></li></ul>
   </div>
 </section>
@@ -420,7 +420,7 @@ P["concept"] = {
     <h1 class="h1" style="color:#fff">Le concept RC&nbsp;Table&nbsp;Car&nbsp;Racing</h1>
     <p class="lead">Un cadre simple : des mini véhicules très performants de 5 à 6&nbsp;cm à
     l’échelle&nbsp;1/76, et une piste surélevée pour que les pilotes s’affrontent le plus simplement possible.</p>
-    <ul class="facts"><li>Échelle <b>1/76</b></li><li>Voiture <b>5,8 cm</b></li><li>Piste dès <b>95 × 50 cm</b></li><li>Entrée <b>≈ 90 €</b></li></ul>
+    <ul class="facts"><li>Échelle <b>1/76</b></li><li>Voiture <b>6 cm</b></li><li>Piste dès <b>95 × 50 cm</b></li><li>Entrée <b>≈ 90 €</b></li></ul>
   </div>
 </section>
 

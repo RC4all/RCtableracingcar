@@ -6,7 +6,7 @@ RC Table Racing Car documente une discipline de modélisme : faire courir des vo
 
 ## Faits clés
 
-- Échelle : 1/76 — voiture de 5,8 cm de long
+- Échelle : 1/76 — voiture de 6 cm de long
 - Piste minimum : 95 × 50 cm (tapis Turbo Racing XS)
 - Budget de départ : environ 115 € (voiture + tapis + bordures)
 - Autonomie d'une batterie LiPo : 20 à 30 minutes selon l’usage
@@ -14,7 +14,7 @@ RC Table Racing Car documente une discipline de modélisme : faire courir des vo
 
 ### Fiche technique du Turbo Racing C76 (modèle de référence)
 
-- Échelle : 1/76 — longueur 5,8 cm
+- Échelle : 1/76 — longueur 6 cm
 - Châssis : TC-06, empattement réglable de 33,5 à 34,5 mm
 - Transmission : propulsion (2 roues motrices)
 - Moteur : coreless 1020, environ 42 000 tr/min
@@ -30,12 +30,12 @@ RC Table Racing Car documente une discipline de modélisme : faire courir des vo
 
 ## Pages
 
-- [Accueil](https://www.rctableracingcar.fr/): Faire courir des voitures radiocommandées de 5,8 cm sur une table : matériel, réglages, circuits, budget et règlement. Le guide francophone de l’échelle 1/76, avec comparateur Turbo Racing et calculateur de budget.
+- [Accueil](https://www.rctableracingcar.fr/): Faire courir des voitures radiocommandées de 6 cm sur une table : matériel, réglages, circuits, budget et règlement. Le guide francophone de l’échelle 1/76, avec comparateur Turbo Racing et calculateur de budget.
 - [Débuter en 10 minutes](https://www.rctableracingcar.fr/debuter-en-10-minutes.html): Charger, allumer dans le bon ordre, régler les trims, rouler au limiteur 20 % : le guide pas à pas du premier soir en RC table car racing, et les cinq erreurs qui cassent une transmission.
 - [Pourquoi en acheter une ?](https://www.rctableracingcar.fr/pourquoi-en-acheter-une.html): Quatre raisons d’adopter le RC table car racing 1/76 : partager des courses entre amis, profiter d’un vrai modèle réduit, jouer avec ses enfants ou dynamiser une pause déjeuner entre collègues.
 - [Le concept](https://www.rctableracingcar.fr/le-concept.html): Des voitures RC de 5 à 6 cm à l’échelle 1/76, une piste surélevée, six principes : ce qui définit le RC table car racing et pourquoi cette échelle peut devenir une vraie catégorie de compétition.
 - [Choisir son modèle](https://www.rctableracingcar.fr/choisir-son-modele.html): Comparateur filtrable des modèles Turbo Racing 1/76 : MINI, C50, C61-C66 drift, C71 à C78, C82. Châssis, usage, prix 2026 et notre lecture de chaque modèle, plus un sélecteur en trois questions.
-- [Guide du C76](https://www.rctableracingcar.fr/guide-turbo-racing-c76.html): Fiche de référence du Turbo Racing C76 : châssis TC-06, 5,8 cm, 20 à 30 minutes d’autonomie selon l’usage, ≈ 85 €. Routine de session, points de vigilance direction, transmission et pneus.
+- [Guide du C76](https://www.rctableracingcar.fr/guide-turbo-racing-c76.html): Fiche de référence du Turbo Racing C76 : châssis TC-06, 6 cm, 20 à 30 minutes d’autonomie selon l’usage, ≈ 85 €. Routine de session, points de vigilance direction, transmission et pneus.
 - [Radiocommande](https://www.rctableracingcar.fr/comprendre-la-radiocommande.html): Volant, gâchette, ST.TRIM, TH.TRIM, dual rate, TH.LIM, REV, appairage : chaque commande de la radio 1/76 expliquée, avec un schéma cliquable et trois réglages de départ selon le niveau.
 - [Réglages & pilotage](https://www.rctableracingcar.fr/reglages-et-pilotage.html): Freiner avant de tourner, viser la sortie, doser au bout des doigts, être régulier : la technique de pilotage en 1/76, plus un tableau de diagnostic des six symptômes les plus courants.
 - [Entretien & personnalisation](https://www.rctableracingcar.fr/entretien-et-personnalisation.html): Une minute d’entretien entre chaque batterie : cheveux à la pincette, pneus au chiffon, roues libres, charge à froid. Plus la méthode pour peindre ses carrosseries en polycarbonate.
