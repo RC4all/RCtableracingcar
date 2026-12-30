@@ -125,6 +125,7 @@ FOOTER = """<footer class="site-footer">
           <li><a href="galerie-des-circuits.html">Galerie des circuits</a></li>
           <li><a href="reglement-type-de-course.html">Règlement type</a></li>
           <li><a href="actus.html">Actus</a></li>
+          <li><a href="messages.html">Messages</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>

@@ -1,7 +1,7 @@
 # RC Table Racing Car
 
 Le guide francophone du RC racing sur table à l'échelle 1/76.
-Site statique, sans serveur, sans base de données, sans cookie ni traceur.
+Pages statiques, avec une fonction Vercel et un stockage Blob pour le mur de messages.
 
 **En ligne :** https://rctableracingcar.fr
 **Dépôt :** `rctableracingcar.git`
@@ -15,7 +15,7 @@ site/                 ← ce que Vercel publie
   index.html          accueil
   *.html              19 autres pages
   assets/css/         un seul fichier de styles
-  assets/js/          animations + les 4 outils interactifs
+  assets/js/          animations + outils interactifs + mur de messages
   img/                logo, favicon, schéma de la radio, illustrations
   img/photos/         photos optimisées (WebP + repli JPEG)
   robots.txt · sitemap.xml · llms.txt · manifest.webmanifest
@@ -87,3 +87,47 @@ Site indépendant. Aucun partenariat, aucune commission, aucun lien commercial
 avec Turbo Racing, LDARC ou les revendeurs cités. Les marques et références
 sont mentionnées à titre informatif, les prix sont des ordres de grandeur
 constatés en 2026.
+
+
+## Messages des visiteurs
+
+`messages.html` est accessible depuis le menu Communauté. Les visiteurs publient
+un pseudo et un texte sans compte ni adresse e-mail. La publication est immédiate.
+Les messages sont stockés en JSON dans **Vercel Blob privé** et restent disponibles
+après les redéploiements. `api/messages.js` est une fonction Vercel ; les autres
+pages restent statiques. Le navigateur n’a jamais accès au jeton du stockage.
+
+### Activation dans Vercel
+
+1. Dans le projet Vercel, ouvrir **Storage**, créer un store **Blob privé** et le
+   connecter au projet. Activer la variable de connexion `BLOB_READ_WRITE_TOKEN`
+   pour les environnements voulus. Ne jamais mettre ce jeton dans un fichier de
+   `site/` ni le publier dans Git.
+2. Redéployer le projet. Vercel installe le SDK avec `pnpm install --frozen-lockfile`
+   et publie la fonction `/api/messages` avec les pages du dossier `site/`.
+3. Vérifier un envoi sur le déploiement : le message apparaît immédiatement et
+   reste présent après rechargement. Sans connexion Blob, la page indique que le
+   service est indisponible et conserve le texte saisi après un échec.
+
+La fonction valide les longueurs (pseudo 2–40, texte 10–1 500), le consentement,
+le type et l’origine. Un champ piège et une limite d’un envoi par tranche de cinq
+minutes et par adresse réseau freinent les envois automatisés. L’adresse IP n’est
+pas conservée en clair ; les clés de limitation expirent après un jour minimum.
+Ce filtrage simple ne remplace pas le pare-feu Vercel en cas d’attaque distribuée.
+Le texte est affiché avec `textContent` : aucun HTML fourni par un visiteur
+n’est exécuté. Les pages de messages sont chargées par lots de 30.
+
+### Retirer un message
+
+Avec le jeton du stockage chargé dans l’environnement local (par exemple dans
+`.env.local`, ignoré par Git), utiliser :
+
+```sh
+node --env-file=.env.local scripts/moderate-messages.cjs list
+node --env-file=.env.local scripts/moderate-messages.cjs delete UUID_DU_MESSAGE
+```
+
+La suppression ne nécessite pas d’interface d’administration publique. Après
+suppression, le cache de lecture peut prendre jusqu’à 15 secondes pour expirer.
+
+Tests : `pnpm test`. Ils simulent le stockage sans modifier le store de production.

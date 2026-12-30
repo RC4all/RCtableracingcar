@@ -1,0 +1,11 @@
+{
+  "name": "rc-table-racing-car",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/messages.test.cjs",
+    "messages": "node scripts/moderate-messages.cjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "2.9.0"
+  }
+}

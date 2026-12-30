@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": null,
-  "installCommand": null,
+  "installCommand": "pnpm install --frozen-lockfile",
   "outputDirectory": "site",
   "cleanUrls": false,
   "trailingSlash": false,

@@ -3,6 +3,9 @@
    Palette : encre #101215 · orange course oklch(0.6 0.2 41) · papier #fff
    ========================================================================== */
 
+/* Native visibility must win over component display rules. */
+[hidden]{display:none!important}
+
 /* ---------- 1. Tokens ---------- */
 :root{
   --ink:#101215;

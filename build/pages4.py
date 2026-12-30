@@ -580,11 +580,12 @@ P["mentions"] = {
       strictement informatif. Les prix indiqués sont des ordres de grandeur constatés en 2026 et ne
       constituent pas des offres de vente.</p></div>
     <div><h2 class="h3" style="margin-bottom:10px">Données personnelles</h2>
-      <p class="prose">Ce site est un ensemble de pages statiques. La mesure d’audience est limitée au
+      <p class="prose">Les pages de ce site sont principalement statiques. La mesure d’audience est limitée au
       strict minimum et réalisée de manière anonymisée avec Vercel Web Analytics, sans cookie. Les outils
       interactifs (comparateur, sélecteur, calculateur de budget) fonctionnent entièrement dans le navigateur :
       aucune information saisie n’est transmise. Le formulaire de contact ouvre votre logiciel de messagerie et
-      ne transite par aucun serveur.</p></div>
+      ne transite par aucun serveur.</p>
+      <p class="prose" style="margin-top:12px">Sur la page Messages, le pseudo, le texte, le type et la date de publication sont enregistrés chez Vercel et affichés publiquement dès l’envoi. Aucune adresse e-mail n’est demandée. Pour limiter les envois répétés, une empreinte temporaire de l’adresse réseau est conservée séparément et supprimée automatiquement après au moins un jour. Pour demander le retrait d’un message, utilise la <a href="contact.html">page contact</a>.</p></div>
     <div><h2 class="h3" style="margin-bottom:10px">Propriété intellectuelle</h2>
       <p class="prose">Les textes et illustrations de ce site sont la propriété de leur auteur. Toute
       reprise est bienvenue à condition de citer « RC Table Racing Car » et de renvoyer vers la page source.
@@ -640,6 +641,7 @@ P["plan"] = {
       <li style="list-style:none"><a href="clubs-et-pilotes.html">Clubs &amp; Pilotes</a></li>
       <li style="list-style:none"><a href="galerie-des-circuits.html">Galerie des circuits</a></li>
       <li style="list-style:none"><a href="actus.html">Actus</a></li>
+      <li style="list-style:none"><a href="messages.html">Messages</a></li>
       <li style="list-style:none"><a href="contact.html">Contact</a></li></ul></div>
     <div class="card card--flat"><h2 class="h3">Ressources</h2><ul style="display:grid;gap:9px;margin-top:8px">
       <li style="list-style:none"><a href="glossaire.html">Glossaire du 1/76</a></li>
@@ -680,4 +682,64 @@ P["404"] = {
   </div>
 </section>
 """,
+}
+
+
+# Le mur des visiteurs : publication immédiate avec stockage Vercel Blob privé.
+P["messages"] = {
+    "head_bg": "photos/soiree-course-large.webp",
+    "url": "messages.html",
+    "crumb": "Messages",
+    "title": "Messages — le mur des visiteurs RC Table Racing Car",
+    "desc": "Questions, avis et expériences des visiteurs : échange autour du RC racing sur table à l’échelle 1/76. Publication immédiate des messages.",
+    "image": "photos/soiree-course-table.jpg",
+    "image_alt": "Pilotes autour d’un circuit RC sur table",
+    "priority": "0.6",
+    "changefreq": "weekly",
+    "body": """
+<section class="page-head">
+  <div class="wrap page-head-inner stack" style="--gap:20px">
+    <p class="eyebrow">Communauté · Le mur des visiteurs</p>
+    <h1 class="h1" style="color:#fff">Messages</h1>
+    <p class="lead">Une question, un avis ou une expérience à partager ? Laisse un mot à la communauté du RC racing sur table.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap grid g2" style="align-items:start">
+    <div class="stack" style="--gap:20px">
+      <p class="eyebrow">À toi de jouer</p>
+      <h2 class="h2">Laisser un message</h2>
+      <p>Ton message est publié dès son envoi. Seuls ton pseudo, le type de contribution et ton message sont demandés ; aucune adresse e-mail n’est nécessaire.</p>
+      <form id="message-form" class="form-grid" action="/api/messages" method="post">
+        <div hidden aria-hidden="true"><label for="message-website">Site web</label><input id="message-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div><label class="lb" for="message-pseudo">Ton pseudo</label><input class="inp" id="message-pseudo" name="pseudo" required minlength="2" maxlength="40" autocomplete="nickname"></div>
+        <div><label class="lb" for="message-type">Tu souhaites partager…</label><select class="inp" id="message-type" name="type"><option>Un message</option><option>Une question</option><option>Un avis</option></select></div>
+        <div><label class="lb" for="message-text">Ton message</label><textarea class="inp" id="message-text" name="message" required minlength="10" maxlength="1500" aria-describedby="message-help"></textarea><p class="tiny" id="message-help" style="margin-top:8px">De 10 à 1 500 caractères. Évite les coordonnées personnelles et les liens publicitaires.</p></div>
+        <label style="display:flex;align-items:flex-start;gap:12px"><input type="checkbox" name="accord" required style="margin-top:6px;flex-shrink:0"><span>J’accepte la publication de mon pseudo et de mon message sur cette page.</span></label>
+        <div><button class="btn btn--race" type="submit" disabled>Publier mon message <span aria-hidden="true">→</span></button></div>
+        <p class="tiny">Ton message sera visible de tous. Les contributions publicitaires, abusives ou hors sujet peuvent être retirées.</p>
+        <p id="message-status" role="status" class="tiny" hidden></p>
+      </form>
+      <noscript><p>Active JavaScript pour publier un message. Pour nous contacter, écris à <a href="mailto:c9149t0yz@relay.firefox.com">c9149t0yz@relay.firefox.com</a>.</p></noscript>
+    </div>
+    <aside class="callout">
+      <p class="eyebrow">L’esprit du paddock</p>
+      <h2 class="h3" style="margin:12px 0">Des échanges entre passionnés</h2>
+      <p>Débutants et pilotes expérimentés sont les bienvenus. Partage tes essais, pose ta question ou raconte ta dernière course, avec respect et bonne humeur.</p>
+      <p style="margin-top:16px">Pour une demande privée, une correction ou le retrait d’un message, passe par la <a href="contact.html">page contact</a>.</p>
+    </aside>
+  </div>
+</section>
+<section class="section section--paper2" aria-labelledby="messages-title">
+  <div class="wrap">
+    <p class="eyebrow">Le mur des visiteurs</p>
+    <h2 class="h2" id="messages-title" style="margin:12px 0 26px">Les messages de la communauté</h2>
+    <div id="published-messages" aria-live="polite" aria-busy="false">
+      <p>Chargement des messages…</p>
+    </div>
+    <button class="btn btn--ghost" id="messages-more" type="button" hidden>Voir les messages précédents</button>
+  </div>
+</section>
+<script src="assets/js/messages.js" defer></script>
+"""
 }
