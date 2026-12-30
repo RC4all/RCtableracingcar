@@ -52,7 +52,7 @@ P["clubs"] = {
         <h2 class="h3">Faire la carte du 1/76</h2>
         <p>Tu roules régulièrement quelque part ? Envoie-moi la ville et le contact : cette page a vocation
         à devenir la carte du 1/76 francophone.</p>
-        <p style="margin-top:8px"><a class="link-arrow" href="contact.html">Me contacter <span aria-hidden="true">→</span></a></p></article>
+        <p style="margin-top:8px"><a class="link-arrow" href="messages.html">Me contacter <span aria-hidden="true">→</span></a></p></article>
     </div>
   </div>
 </section>
@@ -65,7 +65,7 @@ P["clubs"] = {
       <h3 class="h3" style="margin-bottom:12px">Aucune date annoncée pour l’instant</h3>
       <p class="prose">La catégorie est jeune : les rencontres se montent de façon informelle. Si tu organises
       quelque chose, même à quatre autour d’une table, dis-le — c’est comme ça qu’un championnat commence.</p>
-      <p style="margin-top:18px"><a class="btn btn--race" href="contact.html">Annoncer une rencontre <span class="arrow" aria-hidden="true">→</span></a></p>
+      <p style="margin-top:18px"><a class="btn btn--race" href="messages.html">Annoncer une rencontre <span class="arrow" aria-hidden="true">→</span></a></p>
     </div>
     <figure class="fig" style="margin-top:32px" data-reveal="scale">
       <img src="img/photos/soiree-course-large.webp" width="900" height="506" loading="lazy" decoding="async" alt="Quatre pilotes autour d’un circuit RC 1/76 monté sur une table dans un bar, radiocommandes en main">
@@ -77,7 +77,7 @@ P["clubs"] = {
       <h2 class="h2" style="margin:12px 0 16px">La carte des pilotes et circuits 1/76</h2>
       <p class="prose">Tu as un circuit maison à faire découvrir, ou tu cherches une équipe dans les environs ?
       Fais-toi connaître et ton appel sera visible ici.</p>
-      <p style="margin-top:20px"><a class="btn btn--race" href="contact.html">S’ANNONCER <span class="arrow" aria-hidden="true">→</span></a></p>
+      <p style="margin-top:20px"><a class="btn btn--race" href="messages.html">S’ANNONCER <span class="arrow" aria-hidden="true">→</span></a></p>
       <div class="table-wrap" style="margin-top:26px">
         <table class="data">
           <caption>Les annonces pour rouler et partager un circuit RC 1/76</caption>
@@ -194,7 +194,7 @@ P["galerie"] = {
         <span class="tiny">Emplacement libre</span>
         <p class="h3">ta piste ici</p>
         <p class="prose" style="font-size:15px">Envoie une photo et une légende, elle est publiée avec ton nom.</p>
-        <a class="btn btn--sm btn--race" href="contact.html">Envoyer une photo</a>
+        <a class="btn btn--sm btn--race" href="messages.html">Envoyer une photo</a>
       </div>
     </div>
   </div>
@@ -309,7 +309,7 @@ P["actus"] = {
         for i, (d, h, s, t, x, u, img) in enumerate(_POSTS)) + """
     </div>
     <p class="tiny" style="margin-top:26px">Une info à partager, un essai à proposer ?
-      <a href="contact.html">Écris-moi</a>.</p>
+      <a href="messages.html">Écris-moi</a>.</p>
   </div>
 </section>
 """,
@@ -381,7 +381,7 @@ P["glossaire"] = {
 """ + "".join(
         '      <div class="gloss-item"><dt>{t}</dt><dd>{d}</dd></div>\n'.format(t=t, d=d)
         for t, d in _TERMS) + """    </dl>
-    <p class="tiny" style="margin-top:22px">Un terme manque ? <a href="contact.html">Signale-le</a>.</p>
+    <p class="tiny" style="margin-top:22px">Un terme manque ? <a href="messages.html">Signale-le</a>.</p>
   </div>
 </section>
 
@@ -473,7 +473,7 @@ P["faq"] = {
         '      <details{op}><summary><h2 style="display:inline;font:inherit;text-transform:inherit">{q}</h2></summary>'
         '<div class="faq-a"><p>{a}</p></div></details>\n'.format(q=q, a=a, op=" open" if i == 0 else "")
         for i, (q, a) in enumerate(_FAQ)) + """    </div>
-    <p class="tiny" style="margin-top:28px">Ta question n’est pas là ? <a href="contact.html">Pose-la</a>.</p>
+    <p class="tiny" style="margin-top:28px">Ta question n’est pas là ? <a href="messages.html">Pose-la</a>.</p>
   </div>
 </section>
 
@@ -485,6 +485,7 @@ P["faq"] = {
 #  CONTACT
 # =========================================================================== #
 P["contact"] = {
+    "unlisted": True,
     "head_bg": "photos/soiree-course-large.webp",
     "url": "contact.html",
     "crumb": "Contact",
@@ -571,7 +572,7 @@ P["mentions"] = {
   <div class="wrap-narrow stack" style="--gap:28px">
     <div><h2 class="h3" style="margin-bottom:10px">Éditeur</h2>
       <p class="prose">Site personnel édité par un passionné de modélisme RC, à titre non commercial.
-      Contact : le <a href="contact.html">formulaire de contact</a>.</p></div>
+      Contact : le <a href="messages.html">formulaire de messages</a>.</p></div>
     <div><h2 class="h3" style="margin-bottom:10px">Hébergement</h2>
       <p class="prose">Ce site est hébergé par <a href="https://vercel.com" target="_blank" rel="noopener">Vercel</a>.</p></div>
     <div><h2 class="h3" style="margin-bottom:10px">Indépendance</h2>
@@ -585,7 +586,7 @@ P["mentions"] = {
       interactifs (comparateur, sélecteur, calculateur de budget) fonctionnent entièrement dans le navigateur :
       aucune information saisie n’est transmise. Le formulaire de contact ouvre votre logiciel de messagerie et
       ne transite par aucun serveur.</p>
-      <p class="prose" style="margin-top:12px">Sur la page Messages, le pseudo, le texte, le type et la date de publication sont enregistrés chez Vercel et affichés publiquement dès l’envoi. Une adresse e-mail peut être fournie à titre facultatif pour recevoir une réponse personnelle. Elle est conservée dans le stockage privé avec le message, accessible uniquement au responsable du site, et n’est jamais renvoyée par l’API publique. Une notification contenant le message et l’adresse e-mail facultative peut être transmise au responsable du site par le service d’envoi Resend. Pour limiter les envois répétés, une empreinte temporaire de l’adresse réseau est conservée séparément et supprimée automatiquement après au moins un jour. Pour demander le retrait d’un message, utilise la <a href="contact.html">page contact</a>.</p></div>
+      <p class="prose" style="margin-top:12px">Sur la page Messages, le pseudo, le texte, le type et la date de publication sont enregistrés chez Vercel et affichés publiquement dès l’envoi. Une adresse e-mail peut être fournie à titre facultatif pour recevoir une réponse personnelle. Elle est conservée dans le stockage privé avec le message, accessible uniquement au responsable du site, et n’est jamais renvoyée par l’API publique. Une notification contenant le message et l’adresse e-mail facultative peut être transmise au responsable du site par le service d’envoi Resend. Pour limiter les envois répétés, une empreinte temporaire de l’adresse réseau est conservée séparément et supprimée automatiquement après au moins un jour. Pour demander le retrait d’un message, utilise la <a href="messages.html">page Messages</a>.</p></div>
     <div><h2 class="h3" style="margin-bottom:10px">Propriété intellectuelle</h2>
       <p class="prose">Les textes et illustrations de ce site sont la propriété de leur auteur. Toute
       reprise est bienvenue à condition de citer « RC Table Racing Car » et de renvoyer vers la page source.
@@ -641,8 +642,7 @@ P["plan"] = {
       <li style="list-style:none"><a href="clubs-et-pilotes.html">Clubs &amp; Pilotes</a></li>
       <li style="list-style:none"><a href="galerie-des-circuits.html">Galerie des circuits</a></li>
       <li style="list-style:none"><a href="actus.html">Actus</a></li>
-      <li style="list-style:none"><a href="messages.html">Messages</a></li>
-      <li style="list-style:none"><a href="contact.html">Contact</a></li></ul></div>
+      <li style="list-style:none"><a href="messages.html">Messages</a></li></ul></div>
     <div class="card card--flat"><h2 class="h3">Ressources</h2><ul style="display:grid;gap:9px;margin-top:8px">
       <li style="list-style:none"><a href="glossaire.html">Glossaire du 1/76</a></li>
       <li style="list-style:none"><a href="questions-frequentes.html">Questions fréquentes</a></li>

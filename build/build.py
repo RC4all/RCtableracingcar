@@ -93,7 +93,7 @@ FOOTER = """<footer class="site-footer">
         </a>
         <p>Le guide francophone du RC racing sur table à l’échelle&nbsp;1/76. Site indépendant,
         sans lien commercial avec Turbo&nbsp;Racing, LDARC ou les revendeurs cités.</p>
-        <p style="margin-top:14px"><a href="contact.html" class="link-arrow" style="color:var(--race-light)">Écrire au site <span aria-hidden="true">→</span></a></p>
+        <p style="margin-top:14px"><a href="messages.html" class="link-arrow" style="color:var(--race-light)">Écrire au site <span aria-hidden="true">→</span></a></p>
       </div>
       <div class="footer-col">
         <span class="tiny">Débuter</span>
@@ -126,7 +126,6 @@ FOOTER = """<footer class="site-footer">
           <li><a href="reglement-type-de-course.html">Règlement type</a></li>
           <li><a href="actus.html">Actus</a></li>
           <li><a href="messages.html">Messages</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
     </div>
@@ -169,7 +168,7 @@ def pagenav(slug):
         out.append('<a href="{u}"><span class="tiny">Suivant →</span><b>{t}</b></a>'.format(
             u=PAGES[nxt]["url"], t=PAGES[nxt]["crumb"]))
     else:
-        out.append('<a href="questions-frequentes.html"><span class="tiny">Suivant →</span><b>Questions fréquentes</b></a>')
+        out.append('<a href="messages.html"><span class="tiny">Suivant →</span><b>Messages</b></a>')
     out.append('</nav>')
     return "".join(out)
 
@@ -350,7 +349,7 @@ def write_sitemap():
     for slug, p in PAGES.items():
         # La page d'erreur est utile aux visiteurs, mais ne doit jamais être proposée
         # aux moteurs de recherche comme une page de contenu.
-        if slug == "404":
+        if slug == "404" or p.get("unlisted"):
             continue
         loc = DOMAIN + "/" + ("" if slug == "index" else p["url"])
         rows.append(

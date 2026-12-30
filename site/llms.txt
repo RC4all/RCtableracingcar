@@ -48,7 +48,7 @@ RC Table Racing Car documente une discipline de modélisme : faire courir des vo
 - [Actus](https://www.rctableracingcar.fr/actus.html): Nouveautés matériel, essais longue durée, ateliers de construction et comptes rendus de soirées : le journal du RC table car racing à l’échelle 1/76.
 - [Glossaire](https://www.rctableracingcar.fr/glossaire.html): ESC, trim, dual rate, LiPo, RTR, survirage, TC-06, RFID : le vocabulaire du RC racing traduit pour l’échelle 1/76, en vingt définitions courtes et vérifiées.
 - [Questions fréquentes](https://www.rctableracingcar.fr/questions-frequentes.html): Jouet ou modélisme, âge minimum, surface de roulage, autonomie, chronométrage, choix du modèle, fiche technique, où acheter : les onze questions les plus fréquentes sur le RC racing sur table.
-- [Contact](https://www.rctableracingcar.fr/contact.html): Ce site est tenu par un pilote, pas par une marque. Écrivez pour signaler un club, proposer une photo de circuit, corriger une erreur technique ou organiser une rencontre.
+- [Messages](https://www.rctableracingcar.fr/messages.html): Questions, messages et avis des visiteurs. Publication immédiate, adresse e-mail facultative et privée pour une réponse personnelle.
 
 ## Ressources
 

@@ -28,7 +28,6 @@ NAV = [
         ("Galerie des circuits", "galerie", "Les pistes des pilotes"),
         ("Actus", "actus", "Essais, ateliers, comptes rendus"),
         ("Messages", "messages", "Questions, avis et expériences"),
-        ("Contact", "contact", "Signaler un club, corriger"),
     ]),
     ("Ressources", [
         ("Glossaire du 1/76", "glossaire", "20 termes expliqués"),
@@ -40,7 +39,7 @@ NAV = [
 # Ordre de lecture (précédent / suivant en bas de page)
 ORDER = ["debuter", "pourquoi", "concept", "modeles", "c76", "radio", "pilotage", "entretien",
          "circuits", "comptage", "budget", "reglement", "clubs", "galerie", "actus", "messages",
-         "glossaire", "faq", "contact"]
+         "glossaire", "faq"]
 
 
 # --------------------------------------------------------------------------- #
