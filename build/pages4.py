@@ -723,7 +723,7 @@ P["messages"] = {
       <noscript><p>Active JavaScript pour publier un message. Pour nous contacter, écris à <a href="mailto:c9149t0yz@relay.firefox.com">c9149t0yz@relay.firefox.com</a>.</p></noscript>
     </div>
     <aside class="stack" style="--gap:20px">
-      <div class="callout callout--race"><span class="tiny">Le plus rapide</span>
+      <div class="callout"><span class="tiny">Le plus rapide</span>
         <h2 class="h3" style="margin:6px 0 10px">Le groupe Facebook</h2>
         <p class="prose">« Turbo Racing RC 1:76 France » — pour une réponse rapide et l’avis de plusieurs pilotes.</p></div>
       <div class="callout"><span class="tiny">Ce site est indépendant</span>
