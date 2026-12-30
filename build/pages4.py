@@ -700,15 +700,15 @@ P["messages"] = {
 <section class="page-head">
   <div class="wrap page-head-inner stack" style="--gap:20px">
     <p class="eyebrow">Communauté</p>
-    <h1 class="h1" style="color:#fff">Messages</h1>
-    <p class="lead">Ce site est tenu par un pilote passionné, pas par une marque. Exprime-toi ici pour poser une question, signaler un club, proposer une photo de circuit, corriger une erreur technique ou organiser une rencontre.</p>
+    <h1 class="h1" style="color:#fff">MESSAGES ENTRE NOUS</h1>
+    <p class="lead">Ce site est tenu par un pilote passionné, pas par une marque. Exprime-toi ici pour partager une expérience, poser une question, signaler un club, proposer une photo de circuit, corriger une erreur technique ou organiser une rencontre.</p>
   </div>
 </section>
 <section class="section">
   <div class="wrap grid g-side" style="align-items:start">
     <div class="stack" style="--gap:20px">
       <h2 class="h2">Écrire un message</h2>
-      <p>Exprime-toi ici. Tu peux aussi laisser ton adresse e-mail si tu souhaites une réponse personnelle ; elle restera privée.</p>
+      <p>Exprime-toi ici. Tu peux aussi laisser ton adresse e-mail si tu souhaites une réponse personnelle, elle restera privée. Les messages parus se trouvent en bas de page.</p>
       <form id="message-form" class="form-grid" action="/api/messages" method="post">
         <div hidden aria-hidden="true"><label for="message-website">Site web</label><input id="message-website" name="website" tabindex="-1" autocomplete="off"></div>
         <div><label class="lb" for="message-pseudo">Ton pseudo</label><input class="inp" id="message-pseudo" name="pseudo" required minlength="2" maxlength="40" autocomplete="nickname"></div>
@@ -725,15 +725,11 @@ P["messages"] = {
     <aside class="stack" style="--gap:20px">
       <div class="callout callout--race"><span class="tiny">Le plus rapide</span>
         <h2 class="h3" style="margin:6px 0 10px">Le groupe Facebook</h2>
-        <p class="prose">« Turbo Racing RC 1:76 France » — pour une réponse en quelques heures et l’avis de
-        plusieurs pilotes plutôt qu’un seul.</p></div>
+        <p class="prose">« Turbo Racing RC 1:76 France » — pour une réponse rapide et l’avis de plusieurs pilotes.</p></div>
       <div class="callout"><span class="tiny">Ce site est indépendant</span>
         <p class="prose" style="margin-top:8px">Aucun partenariat, aucune commission, aucun lien commercial avec
         Turbo&nbsp;Racing, LDARC ou les revendeurs cités. Les prix sont des ordres de grandeur constatés,
         pas des offres.</p></div>
-      <div class="callout"><span class="tiny">Une erreur technique ?</span>
-        <p class="prose" style="margin-top:8px">Signale-la précisément — page, phrase, et ce qui devrait être
-        écrit. Le but est que ce site devienne la référence du 1/76, et ça se construit à plusieurs.</p></div>
     </aside>
   </div>
 </section>
